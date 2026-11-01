@@ -1,4 +1,4 @@
-# Unified.to (unified-to)
+# Unified.to
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,283 +66,278 @@
 
 Unified is a real-time unified API platform that provides access to over 360 integrations across 22 categories for B2B SaaS and AI-native products. Unlike traditional integration platforms that cache or sync data periodically, Unified operates with a pass-through architecture where every request hits the source API live, ensuring no stale data and eliminating the need for storage of customer information.
 
-**URL:** [Visit APIs.json URL](https://raw.githubusercontent.com/api-evangelist/unified-to/refs/heads/main/apis.yml)
+**Areas:** Integration · Unified API
 
-**Run:** [Capabilities Using Naftiko](https://github.com/naftiko/fleet?utm_source=api-evangelist&utm_medium=readme&utm_campaign=company-api-evangelist&utm_content=repo)
+## Unified.to on APIs.io
 
-## Tags:
+Everything profiled for Unified.to is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/unified-to/](https://apis.io/providers/unified-to/)** — or go straight to one of the APIs or properties below.
 
- - Integrations, Unified API
+### APIs (31)
 
-## Timestamps
+- [Unified.to](https://apis.io/apis/unified-to/unified-to/) — Unified APIs for HR, ATS, CRM & Authentication. One API to access 360+ integrations across 22 categories with real-time pass-through architecture.
+- [Unified.to Authentication API](https://apis.io/apis/unified-to/auth-api/) — Unified authentication API supporting OAuth 2 OpenID with 140+ identity provider integrations for adding user logins and signups.
+- [Unified.to Accounting API](https://apis.io/apis/unified-to/unified-to-accounting-api/) — The accounting API from Unified.to — 38 operation(s) for accounting.
+- [Unified.to Ads API](https://apis.io/apis/unified-to/unified-to-ads-api/) — The ads API from Unified.to — 17 operation(s) for ads.
+- [Unified.to Assessment API](https://apis.io/apis/unified-to/unified-to-assessment-api/) — The assessment API from Unified.to — 3 operation(s) for assessment.
+- [Unified.to Ats API](https://apis.io/apis/unified-to/unified-to-ats-api/) — The ats API from Unified.to — 17 operation(s) for ats.
+- [Unified.to Auth API](https://apis.io/apis/unified-to/unified-to-auth-api/) — The auth API from Unified.to — 2 operation(s) for auth.
+- [Unified.to Calendar API](https://apis.io/apis/unified-to/unified-to-calendar-api/) — The calendar API from Unified.to — 11 operation(s) for calendar.
+- [Unified.to Commerce API](https://apis.io/apis/unified-to/unified-to-commerce-api/) — The commerce API from Unified.to — 17 operation(s) for commerce.
+- [Unified.to CRM API](https://apis.io/apis/unified-to/unified-to-crm-api/) — The crm API from Unified.to — 12 operation(s) for crm.
+- [Unified.to Enrich API](https://apis.io/apis/unified-to/unified-to-enrich-api/) — The enrich API from Unified.to — 2 operation(s) for enrich.
+- [Unified.to Forms API](https://apis.io/apis/unified-to/unified-to-forms-api/) — The forms API from Unified.to — 4 operation(s) for forms.
+- [Unified.to Genai API](https://apis.io/apis/unified-to/unified-to-genai-api/) — The genai API from Unified.to — 4 operation(s) for genai.
+- [Unified.to Hris API](https://apis.io/apis/unified-to/unified-to-hris-api/) — The hris API from Unified.to — 22 operation(s) for hris.
+- [Unified.to Kms API](https://apis.io/apis/unified-to/unified-to-kms-api/) — The kms API from Unified.to — 6 operation(s) for kms.
+- [Unified.to Lms API](https://apis.io/apis/unified-to/unified-to-lms-api/) — The lms API from Unified.to — 14 operation(s) for lms.
+- [Unified.to Martech API](https://apis.io/apis/unified-to/unified-to-martech-api/) — The martech API from Unified.to — 7 operation(s) for martech.
+- [Unified.to Messaging API](https://apis.io/apis/unified-to/unified-to-messaging-api/) — The messaging API from Unified.to — 5 operation(s) for messaging.
+- [Unified.to Metadata API](https://apis.io/apis/unified-to/unified-to-metadata-api/) — The metadata API from Unified.to — 2 operation(s) for metadata.
+- [Unified.to Passthrough API](https://apis.io/apis/unified-to/unified-to-passthrough-api/) — The passthrough API from Unified.to — 1 operation(s) for passthrough.
+- [Unified.to Payment API](https://apis.io/apis/unified-to/unified-to-payment-api/) — The payment API from Unified.to — 10 operation(s) for payment.
+- [Unified.to Repo API](https://apis.io/apis/unified-to/unified-to-repo-api/) — The repo API from Unified.to — 10 operation(s) for repo.
+- [Unified.to SCIM API](https://apis.io/apis/unified-to/unified-to-scim-api/) — The scim API from Unified.to — 4 operation(s) for scim.
+- [Unified.to Shipping API](https://apis.io/apis/unified-to/unified-to-shipping-api/) — The shipping API from Unified.to — 8 operation(s) for shipping.
+- [Unified.to Signing API](https://apis.io/apis/unified-to/unified-to-signing-api/) — The signing API from Unified.to — 6 operation(s) for signing.
+- [Unified.to Storage API](https://apis.io/apis/unified-to/unified-to-storage-api/) — The storage API from Unified.to — 2 operation(s) for storage.
+- [Unified.to Task API](https://apis.io/apis/unified-to/unified-to-task-api/) — The task API from Unified.to — 8 operation(s) for task.
+- [Unified.to Ticketing API](https://apis.io/apis/unified-to/unified-to-ticketing-api/) — The ticketing API from Unified.to — 8 operation(s) for ticketing.
+- [Unified.to Uc API](https://apis.io/apis/unified-to/unified-to-uc-api/) — The uc API from Unified.to — 8 operation(s) for uc.
+- [Unified.to Unified API](https://apis.io/apis/unified-to/unified-to-unified-api/) — The unified API from Unified.to — 14 operation(s) for unified.
+- [Unified.to Verification API](https://apis.io/apis/unified-to/unified-to-verification-api/) — The verification API from Unified.to — 4 operation(s) for verification.
 
-- **Created:** 2026-01-02
-- **Modified:** 2026-05-03
+### Published properties
 
-## APIs
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-### Unified.to CRM API
-Unified CRM API providing real-time access to contacts, companies, deals, pipelines, leads, and activities across 47 integrations including Salesforce, HubSpot, and Pipedrive.
+#### Arazzo workflows (9)
 
-**Human URL:** [https://unified.to/crm](https://unified.to/crm)
+Multi-step workflows that chain operations into a business task.
 
-#### Tags:
+- [Unified.to Accounting Invoice From Contact](https://apis.io/arazzos/unified-to/unified-to-accounting-invoice-workflow/)
+- [Unified.to ATS Candidate Application](https://apis.io/arazzos/unified-to/unified-to-ats-candidate-application-workflow/)
+- [Unified.to ATS Job Pipeline](https://apis.io/arazzos/unified-to/unified-to-ats-job-pipeline-workflow/)
+- [Unified.to Commerce Item And Inventory](https://apis.io/arazzos/unified-to/unified-to-commerce-item-inventory-workflow/)
+- [Unified.to Connection And Webhook Provisioning](https://apis.io/arazzos/unified-to/unified-to-connection-webhook-provisioning-workflow/)
+- [Unified.to CRM Contact Lifecycle](https://apis.io/arazzos/unified-to/unified-to-crm-contact-lifecycle-workflow/)
+- [Unified.to CRM Deal With Company](https://apis.io/arazzos/unified-to/unified-to-crm-deal-with-company-workflow/)
+- [Unified.to HRIS Employee Onboarding](https://apis.io/arazzos/unified-to/unified-to-hris-employee-onboarding-workflow/)
+- [Unified.to HRIS Time-Off Request](https://apis.io/arazzos/unified-to/unified-to-hris-timeoff-request-workflow/)
 
- - Contacts, CRM, Deals, Sales
+#### MCP servers (1)
 
-#### Properties
+Model Context Protocol servers that expose the API to agents.
 
-- [Documentation](https://unified.to/crm)
-- [Documentation](https://docs.unified.to/crm/overview)
-- [OpenAPI](openapi/unified-to-crm-openapi.yaml)
-- [JSON Schema - CRM Contact](json-schema/unified-to-crm-contact-schema.json)
-- [JSON Schema - CRM Company](json-schema/unified-to-crm-company-schema.json)
-- [JSON Schema - CRM Deal](json-schema/unified-to-crm-deal-schema.json)
-- [Example - List CRM Contacts](examples/unified-to-list-crm-contacts-example.json)
+- [Unified.to MCP Server](https://apis.io/servers/unified-to/unified-to-mcp-server/)
 
-### Unified.to HR & Directory API
-Unified HR and directory API providing real-time access to HR, payroll, and employee directory data across 223 integrations.
+#### Agentic access (1)
 
-**Human URL:** [https://unified.to/hris](https://unified.to/hris)
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Tags:
+- [Unified To Agentic Access](https://apis.io/agentic-access/unified-to/unified-to-agentic-access/)
 
- - Directory, HR, HRIS, Payroll
+#### JSON Schema (1096)
 
-#### Properties
+The data models the API reads and writes.
 
-- [Documentation](https://unified.to/hris)
-- [Documentation](https://docs.unified.to/hris/overview)
-- [OpenAPI](openapi/unified-to-hris-openapi.yaml)
-- [JSON Schema - HRIS Employee](json-schema/unified-to-hris-employee-schema.json)
-- [Example - Create HRIS Employee](examples/unified-to-create-hris-employee-example.json)
+- [AccountingAccount](https://apis.io/schemas/unified-to/unified-to-accounting-account/)
+- [AccountingContact](https://apis.io/schemas/unified-to/unified-to-accounting-contact/)
+- [AccountingInvoice](https://apis.io/schemas/unified-to/unified-to-accounting-invoice/)
+- [AccountingTransaction](https://apis.io/schemas/unified-to/unified-to-accounting-transaction/)
+- [AccountingAccount](https://apis.io/schemas/unified-to/unified-to-accountingaccount/)
+- [AccountingAccounts](https://apis.io/schemas/unified-to/unified-to-accountingaccounts/)
+- [AccountingAccountTaxonomy](https://apis.io/schemas/unified-to/unified-to-accountingaccounttaxonomy/)
+- [AccountingAssociatedContact](https://apis.io/schemas/unified-to/unified-to-accountingassociatedcontact/)
+- [AccountingAttachment](https://apis.io/schemas/unified-to/unified-to-accountingattachment/)
+- [AccountingBalancesheet](https://apis.io/schemas/unified-to/unified-to-accountingbalancesheet/)
+- [AccountingBalancesheetItem](https://apis.io/schemas/unified-to/unified-to-accountingbalancesheetitem/)
+- [AccountingBalancesheets](https://apis.io/schemas/unified-to/unified-to-accountingbalancesheets/)
+- [AccountingBill](https://apis.io/schemas/unified-to/unified-to-accountingbill/)
+- [AccountingBills](https://apis.io/schemas/unified-to/unified-to-accountingbills/)
+- [AccountingCashflow](https://apis.io/schemas/unified-to/unified-to-accountingcashflow/)
+- [AccountingCashflowItem](https://apis.io/schemas/unified-to/unified-to-accountingcashflowitem/)
+- [AccountingCashflows](https://apis.io/schemas/unified-to/unified-to-accountingcashflows/)
+- [AccountingCashflowSection](https://apis.io/schemas/unified-to/unified-to-accountingcashflowsection/)
+- [AccountingCategories](https://apis.io/schemas/unified-to/unified-to-accountingcategories/)
+- [AccountingCategory](https://apis.io/schemas/unified-to/unified-to-accountingcategory/)
+- [AccountingContact](https://apis.io/schemas/unified-to/unified-to-accountingcontact/)
+- [AccountingContactPaymentMethod](https://apis.io/schemas/unified-to/unified-to-accountingcontactpaymentmethod/)
+- [AccountingContacts](https://apis.io/schemas/unified-to/unified-to-accountingcontacts/)
+- [AccountingCreditmemo](https://apis.io/schemas/unified-to/unified-to-accountingcreditmemo/)
+- [AccountingCreditmemoes](https://apis.io/schemas/unified-to/unified-to-accountingcreditmemoes/)
+- …and 1071 more published on APIs.io
 
-### Unified.to ATS API
-Unified ATS API providing real-time access to recruiting data including jobs, candidates, applications, interviews, and hiring decisions across 73 integrations.
+#### JSON Structure (12)
 
-**Human URL:** [https://unified.to/ats](https://unified.to/ats)
+Data models expressed in JSON Structure.
 
-#### Tags:
+- [Unified To Accounting Invoice Structure](https://apis.io/json-structure/unified-to/unified-to-accounting-invoice-structure/)
+- [Unified To Ats Candidate Structure](https://apis.io/json-structure/unified-to/unified-to-ats-candidate-structure/)
+- [Unified To Calendar Event Structure](https://apis.io/json-structure/unified-to/unified-to-calendar-event-structure/)
+- [Unified To Commerce Item Structure](https://apis.io/json-structure/unified-to/unified-to-commerce-item-structure/)
+- [Unified To Crm Contact Structure](https://apis.io/json-structure/unified-to/unified-to-crm-contact-structure/)
+- [Unified To Crm Deal Structure](https://apis.io/json-structure/unified-to/unified-to-crm-deal-structure/)
+- [Unified To Hris Employee Structure](https://apis.io/json-structure/unified-to/unified-to-hris-employee-structure/)
+- [Unified To Messaging Message Structure](https://apis.io/json-structure/unified-to/unified-to-messaging-message-structure/)
+- [Unified To Payment Payment Structure](https://apis.io/json-structure/unified-to/unified-to-payment-payment-structure/)
+- [Unified To Structure](https://apis.io/json-structure/unified-to/unified-to-structure/)
+- [Unified To Task Task Structure](https://apis.io/json-structure/unified-to/unified-to-task-task-structure/)
+- [Unified To Ticketing Ticket Structure](https://apis.io/json-structure/unified-to/unified-to-ticketing-ticket-structure/)
 
- - Applicant Tracking, ATS, Hiring, Recruiting
+#### JSON-LD (1)
 
-#### Properties
+Linked-data contexts for the provider's vocabulary.
 
-- [Documentation](https://unified.to/ats)
-- [Documentation](https://docs.unified.to/ats/overview)
-- [OpenAPI](openapi/unified-to-ats-openapi.yaml)
-- [JSON Schema - ATS Job](json-schema/unified-to-ats-job-schema.json)
-- [JSON Schema - ATS Candidate](json-schema/unified-to-ats-candidate-schema.json)
-- [JSON Schema - ATS Application](json-schema/unified-to-ats-application-schema.json)
-- [Example - List ATS Jobs](examples/unified-to-list-ats-jobs-example.json)
+- [Unified To Context](https://apis.io/jsonld/unified-to/unified-to-context/)
 
-### Unified.to Accounting API
-Unified accounting API providing real-time access to accounting data across 41 integrations including QuickBooks, Xero, and FreshBooks.
+#### Vocabulary (1)
 
-**Human URL:** [https://unified.to/accounting](https://unified.to/accounting)
+The provider's domain terms, defined.
 
-#### Tags:
+- [Unified.to Domain Vocabulary](https://apis.io/vocabularies/unified-to/unified-to-vocabulary/)
 
- - Accounting, Financial, Invoices, Payments
+#### Examples (3)
 
-#### Properties
+Example requests and responses.
 
-- [Documentation](https://unified.to/accounting)
-- [Documentation](https://docs.unified.to/accounting/overview)
-- [OpenAPI](openapi/unified-to-accounting-openapi.yaml)
-- [JSON Schema - Accounting Account](json-schema/unified-to-accounting-account-schema.json)
-- [JSON Schema - Accounting Invoice](json-schema/unified-to-accounting-invoice-schema.json)
-- [JSON Schema - Accounting Transaction](json-schema/unified-to-accounting-transaction-schema.json)
+- [Unified To Create Hris Employee Example](https://apis.io/examples/unified-to/unified-to-create-hris-employee-example/)
+- [Unified To List Ats Jobs Example](https://apis.io/examples/unified-to/unified-to-list-ats-jobs-example/)
+- [Unified To List Crm Contacts Example](https://apis.io/examples/unified-to/unified-to-list-crm-contacts-example/)
 
-### Unified.to E-Commerce API
-Unified e-commerce API providing real-time access to e-commerce data across 30 integrations.
+#### Collections (275)
 
-**Human URL:** [https://unified.to/ecommerce](https://unified.to/ecommerce)
+Postman and Open Collection request collections.
 
-#### Tags:
+- [Unified.to account API](https://apis.io/collections/unified-to/open-unified-to-account-api/)
+- [Unified.to account accounting API](https://apis.io/collections/unified-to/open-unified-to-accounting-api/)
+- [Unified.to account activity API](https://apis.io/collections/unified-to/open-unified-to-activity-api/)
+- [Unified.to account ad API](https://apis.io/collections/unified-to/open-unified-to-ad-api/)
+- [Unified.to account ads API](https://apis.io/collections/unified-to/open-unified-to-ads-api/)
+- [Unified.to account apicall API](https://apis.io/collections/unified-to/open-unified-to-apicall-api/)
+- [Unified.to account application API](https://apis.io/collections/unified-to/open-unified-to-application-api/)
+- [Unified.to account applicationstatus API](https://apis.io/collections/unified-to/open-unified-to-applicationstatus-api/)
+- [Unified.to account assessment API](https://apis.io/collections/unified-to/open-unified-to-assessment-api/)
+- [Unified.to account ats API](https://apis.io/collections/unified-to/open-unified-to-ats-api/)
+- [Unified.to account auth API](https://apis.io/collections/unified-to/open-unified-to-auth-api/)
+- [Unified.to account availability API](https://apis.io/collections/unified-to/open-unified-to-availability-api/)
+- [Unified.to account balancesheet API](https://apis.io/collections/unified-to/open-unified-to-balancesheet-api/)
+- [Unified.to account bankaccount API](https://apis.io/collections/unified-to/open-unified-to-bankaccount-api/)
+- [Unified.to account benefit API](https://apis.io/collections/unified-to/open-unified-to-benefit-api/)
+- [Unified.to account bill API](https://apis.io/collections/unified-to/open-unified-to-bill-api/)
+- [Unified.to account branch API](https://apis.io/collections/unified-to/open-unified-to-branch-api/)
+- [Unified.to account busy API](https://apis.io/collections/unified-to/open-unified-to-busy-api/)
+- [Unified.to account calendar API](https://apis.io/collections/unified-to/open-unified-to-calendar-api/)
+- [Unified.to account call API](https://apis.io/collections/unified-to/open-unified-to-call-api/)
+- [Unified.to account campaign API](https://apis.io/collections/unified-to/open-unified-to-campaign-api/)
+- [Unified.to account candidate API](https://apis.io/collections/unified-to/open-unified-to-candidate-api/)
+- [Unified.to account carrier API](https://apis.io/collections/unified-to/open-unified-to-carrier-api/)
+- [Unified.to account cashflow API](https://apis.io/collections/unified-to/open-unified-to-cashflow-api/)
+- [Unified.to account category API](https://apis.io/collections/unified-to/open-unified-to-category-api/)
+- …and 250 more published on APIs.io
 
- - E-Commerce, Orders, Products, Shopping
+#### Governance rules (2)
 
-#### Properties
+Spectral rulesets for the provider's contracts.
 
-- [Documentation](https://unified.to/ecommerce)
-- [OpenAPI](openapi/unified-to-commerce-openapi.yaml)
-- [JSON Schema - Commerce Item](json-schema/unified-to-commerce-item-schema.json)
+- [Unified.to — jsonschema rules](https://apis.io/rules/unified-to/unified-to-jsonschema-spectral-rules/)
+- [Unified.to API Rules](https://apis.io/rules/unified-to/unified-to-spectral-rules/)
 
-### Unified.to Payments API
-Unified payments API providing real-time access to transaction, refund, payout, and subscription data across 16 integrations.
+#### Security (4)
 
-**Human URL:** [https://unified.to/payment](https://unified.to/payment)
+Authentication, trust centre, and vulnerability disclosure.
 
-#### Tags:
+- [Unified To Authentication](https://apis.io/security/unified-to/unified-to-authentication/)
+- [Unified To Domain Security](https://apis.io/security/unified-to/unified-to-domain-security/)
+- [Unified To Trust Center](https://apis.io/security/unified-to/unified-to-trust-center/)
+- [Unified To Vulnerability Disclosure](https://apis.io/security/unified-to/unified-to-vulnerability-disclosure/)
 
- - Billing, Payments, Transactions
+#### Plans and pricing (1)
 
-#### Properties
+Published plans, tiers and prices.
 
-- [Documentation](https://unified.to/payment)
-- [Documentation](https://docs.unified.to/payment/overview)
-- [OpenAPI](openapi/unified-to-it-ops-openapi.yaml)
+- [Unified To Plans Pricing](https://apis.io/plans/unified-to/unified-to-plans-pricing/)
 
-### Unified.to Ticketing API
-Unified ticketing API providing real-time access to support ticket and issue resolution data across 7 integrations.
+#### Rate limits (1)
 
-**Human URL:** [https://unified.to/ticketing](https://unified.to/ticketing)
+Published request limits.
 
-#### Tags:
+- [Unified To Rate Limits](https://apis.io/rate-limits/unified-to/unified-to-rate-limits/)
 
- - Help Desk, Support, Ticketing
+#### FinOps (1)
 
-#### Properties
+What the API costs to run, by operation.
 
-- [Documentation](https://unified.to/ticketing)
-- [Documentation](https://docs.unified.to/ticketing/overview)
-- [OpenAPI](openapi/unified-to-it-ops-openapi.yaml)
+- [Unified To Finops](https://apis.io/finops/unified-to/unified-to-finops/)
 
-### Unified.to Calendar & Meetings API
-Unified calendar and meetings API providing real-time access to calendar and scheduling data across 27 integrations.
+## Where to find this API
 
-**Human URL:** [https://unified.to/calendar](https://unified.to/calendar)
-
-#### Tags:
-
- - Calendar, Meetings, Scheduling
-
-#### Properties
-
-- [Documentation](https://unified.to/calendar)
-- [OpenAPI](openapi/unified-to-productivity-openapi.yaml)
-- [JSON Schema - Calendar Event](json-schema/unified-to-calendar-event-schema.json)
-
-### Unified.to Authentication API
-Unified authentication API supporting OAuth 2 OpenID with 140+ identity provider integrations.
-
-**Human URL:** [https://unified.to/auth](https://unified.to/auth)
-
-#### Tags:
-
- - Authentication, Identity, Login, OAuth
-
-#### Properties
-
-- [Documentation](https://docs.unified.to/auth/overview)
-- [Documentation](https://docs.unified.to/auth/integrations)
-
-## Common Properties
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://unified.to/)
 - [Documentation](https://docs.unified.to/intro)
-- [Getting Started](https://docs.unified.to/quick-start)
-- [Login](https://app.unified.to/login)
-- [Sign Up](https://app.unified.to)
+- [Getting started](https://docs.unified.to/quick-start)
 - [Pricing](https://unified.to/pricing)
-- [Blog](https://unified.to/blog)
+- [Support](https://unified.to/support)
 - [Changelog](https://unified.to/changelog)
-- [Status Page](https://status.unified.to)
-- [Privacy Policy](https://unified.to/privacy)
-- [Terms of Service](https://unified.to/tos)
-- [GitHub Organization](https://github.com/unified-to)
-- [Discord](https://discord.gg/85z7HF7JbD)
-- [LinkedIn](https://www.linkedin.com/company/unified-to/)
-- [MCP Server](https://unified.to/mcp)
-- [CLI](https://github.com/unified-to/unified-cli)
-- [SDK - TypeScript](https://www.npmjs.com/package/@unified-api/typescript-sdk)
-- [SDK - Python](https://github.com/unified-to/unified-python-sdk)
-- [SDK - Go](https://github.com/unified-to/unified-go-sdk)
-- [SDK - Ruby](https://github.com/unified-to/unified-ruby-sdk)
-- [SDK - PHP](https://github.com/unified-to/unified-php-sdk)
-- [SDK - Java](https://central.sonatype.com/artifact/to.unified/unified-java-sdk)
-- [SDK - C#](https://www.nuget.org/packages/UnifiedTo)
-- [Postman Collection](https://api.unified.to/collection.json)
-- [Spectral Rules](rules/unified-to-spectral-rules.yml)
-- [Vocabulary](vocabulary/unified-to-vocabulary.yaml)
-- [JSON-LD Context](json-ld/unified-to-context.jsonld)
-- [Naftiko Capability - Sales and CRM](capabilities/sales-and-crm.yaml)
-- [Naftiko Capability - HR and Talent](capabilities/hr-and-talent.yaml)
-- [Naftiko Capability - Financial Operations](capabilities/financial-operations.yaml)
+- [Blog](https://unified.to/blog)
+- [Security](https://unified.to/security)
+- [Trust centre](https://app.mycroft.io/trust/unified-to)
+- [Terms of service](https://unified.to/tos)
+- [Privacy policy](https://unified.to/privacy)
+- [GitHub](https://github.com/unified-to)
+- [Status](https://status.unified.to)
 
-## Features
+## API Evangelist rating
 
-| Name | Description |
-|------|-------------|
-| Real-Time Pass-Through Architecture | Every API request hits the source system live — no caching, no staleness, no storage of customer data. |
-| 360+ Integrations Across 22 Categories | Single unified API covering CRM, HRIS, ATS, Accounting, E-Commerce, Messaging, Ticketing, Calendar, and 14 more. |
-| Unified Data Models | Common schema across all integrations per category — one Contact model works with Salesforce, HubSpot, Zoho, and 44 others. |
-| OAuth & API Key Management | Built-in connection management UI for OAuth flows, API key storage, and token refresh across all integrations. |
-| Webhook Support | Real-time webhooks that normalize events across integrations into a unified event format. |
-| Multi-Region Deployment | API endpoints in North America, Europe, and Australia for data residency compliance. |
-| MCP Server | Native MCP server support enabling AI agents to access unified integration data through the Model Context Protocol. |
+**Kin Score 63.9** — strong · rubric 0.25.0 · scored 2026-10-23
 
-## Use Cases
+| Facet | Score |
+|---|---|
+| Discoverability | 60.0 |
+| Contract quality | 65.7 |
+| Contract governance | 27.3 |
+| Operational transparency | 55.3 |
+| Developer ergonomics | 69.0 |
+| Access clarity | 60.5 |
 
-| Name | Description |
-|------|-------------|
-| CRM Integration | Sync contacts, companies, and deals across 47 CRM platforms with a single API integration. |
-| HR System Integration | Read and write employee, payroll, and organizational data across 223 HRIS and directory integrations. |
-| Recruiting Automation | Automate ATS workflows — publish jobs, track applications, and schedule interviews across 73 ATS platforms. |
-| Accounting Automation | Create invoices, sync transactions, and manage chart of accounts across 41 accounting platforms. |
-| AI Agent Integration | Provide AI agents with access to customer CRM, HR, accounting, and support data via the MCP server. |
+**Agent readiness 26.1** — agent-aware
 
-## Integrations
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | documented (partial credit) |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | — |
 
-| Name | Description |
-|------|-------------|
-| Salesforce | CRM integration for contacts, companies, and deals via unified CRM API |
-| HubSpot | CRM and marketing automation integration |
-| Workday | HRIS integration for employee and organizational data |
-| BambooHR | HR management platform integration |
-| Greenhouse | ATS integration for jobs, candidates, and applications |
-| QuickBooks | Accounting integration for invoices, transactions, and chart of accounts |
-| Xero | Accounting integration for financial management |
-| Shopify | E-commerce integration for orders, products, and inventory |
+**Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
-## Artifacts
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/unified-to/](https://apis.io/providers/unified-to/).
 
-Machine-readable API specifications organized by format.
+## How this profile is made
 
-### OpenAPI
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-- [Full API (265 paths)](openapi/unified-to-full-openapi.yaml)
-- [Core/Unified](openapi/unified-to-unified-core-openapi.yaml)
-- [CRM](openapi/unified-to-crm-openapi.yaml)
-- [HRIS](openapi/unified-to-hris-openapi.yaml)
-- [ATS](openapi/unified-to-ats-openapi.yaml)
-- [Accounting](openapi/unified-to-accounting-openapi.yaml)
-- [Commerce](openapi/unified-to-commerce-openapi.yaml)
-- [Productivity (Calendar, Messaging, Tasks)](openapi/unified-to-productivity-openapi.yaml)
-- [HR and Talent (LMS, Assessment, Verification)](openapi/unified-to-hr-talent-openapi.yaml)
-- [Marketing (Martech, Ads)](openapi/unified-to-marketing-openapi.yaml)
-- [IT Ops (Ticketing, Call Center, Payments, SCIM)](openapi/unified-to-it-ops-openapi.yaml)
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Unified.to: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
-## Capabilities
+## Open an issue
 
-Naftiko capabilities organized as shared per-API definitions composed into customer-facing workflows.
-
-### Shared Per-API Definitions
-
-- [Unified.to CRM API](capabilities/shared/crm-api.yaml) — 6 operations for contacts, companies, and deals
-- [Unified.to HRIS API](capabilities/shared/hris-api.yaml) — 6 operations for employees, groups, and payslips
-- [Unified.to ATS API](capabilities/shared/ats-api.yaml) — 6 operations for jobs, candidates, and applications
-- [Unified.to Accounting API](capabilities/shared/accounting-api.yaml) — 7 operations for invoices, transactions, and payments
-
-### Workflow Capabilities
-
-| Workflow | APIs Combined | Tools | Persona |
-|----------|--------------|-------|---------|
-| [Sales and CRM](capabilities/sales-and-crm.yaml) | Unified.to CRM API | 5 | Revenue Operations Developer, CRM Integrator |
-| [HR and Talent](capabilities/hr-and-talent.yaml) | Unified.to HRIS API, Unified.to ATS API | 9 | HR Technology Developer, People Operations Engineer |
-| [Financial Operations](capabilities/financial-operations.yaml) | Unified.to Accounting API | 6 | Fintech Developer, Finance Operations Engineer |
-
-## Vocabulary
-
-- [Unified.to Vocabulary](vocabulary/unified-to-vocabulary.yaml) — Unified taxonomy mapping 15 resources, 6 actions, 3 workflows, and 3 personas across operational (OpenAPI) and capability (Naftiko) dimensions
-
-## Rules
-
-- [Unified.to Spectral Rules](rules/unified-to-spectral-rules.yml) — 33 rules across 10 categories enforcing Unified.to API conventions
-
-## Maintainers
-
-**FN:** Kin Lane
-
-**Email:** kin@apievangelist.com
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/unified-to/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
