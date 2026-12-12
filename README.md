@@ -66,13 +66,13 @@
 
 Unified is a real-time unified API platform that provides access to over 360 integrations across 22 categories for B2B SaaS and AI-native products. Unlike traditional integration platforms that cache or sync data periodically, Unified operates with a pass-through architecture where every request hits the source API live, ensuring no stale data and eliminating the need for storage of customer information.
 
-**Areas:** Integration · Unified API
+**Areas:** Integration · Unified API · API · CRM · HR · Messaging · Calendar · Accounting · B2B SaaS
 
 ## Unified.to on APIs.io
 
 Everything profiled for Unified.to is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/unified-to/](https://apis.io/providers/unified-to/)** — or go straight to one of the APIs or properties below.
 
-### APIs (31)
+### APIs (47)
 
 - [Unified.to](https://apis.io/apis/unified-to/unified-to/) — Unified APIs for HR, ATS, CRM & Authentication. One API to access 360+ integrations across 22 categories with real-time pass-through architecture.
 - [Unified.to Authentication API](https://apis.io/apis/unified-to/auth-api/) — Unified authentication API supporting OAuth 2 OpenID with 140+ identity provider integrations for adding user logins and signups.
@@ -105,6 +105,22 @@ Everything profiled for Unified.to is published on APIs.io rather than in this r
 - [Unified.to Uc API](https://apis.io/apis/unified-to/unified-to-uc-api/) — The uc API from Unified.to — 8 operation(s) for uc.
 - [Unified.to Unified API](https://apis.io/apis/unified-to/unified-to-unified-api/) — The unified API from Unified.to — 14 operation(s) for unified.
 - [Unified.to Verification API](https://apis.io/apis/unified-to/unified-to-verification-api/) — The verification API from Unified.to — 4 operation(s) for verification.
+- [Unified.to Affiliate API](https://apis.io/apis/unified-to/unified-to-affiliate-api/) — The affiliate API from Unified.to, for affiliate.
+- [Unified.to Analytics API](https://apis.io/apis/unified-to/unified-to-analytics-api/) — The analytics API from Unified.to, for analytics.
+- [Unified.to Cdp API](https://apis.io/apis/unified-to/unified-to-cdp-api/) — The cdp API from Unified.to, for cdp.
+- [Unified.to Clubs API](https://apis.io/apis/unified-to/unified-to-clubs-api/) — The clubs API from Unified.to, for clubs.
+- [Unified.to Compute API](https://apis.io/apis/unified-to/unified-to-compute-api/) — The compute API from Unified.to, for compute.
+- [Unified.to Datastore API](https://apis.io/apis/unified-to/unified-to-datastore-api/) — The datastore API from Unified.to, for datastore.
+- [Unified.to Dms API](https://apis.io/apis/unified-to/unified-to-dms-api/) — The dms API from Unified.to, for dms.
+- [Unified.to Fhir API](https://apis.io/apis/unified-to/unified-to-fhir-api/) — The fhir API from Unified.to, for fhir.
+- [Unified.to Healthcare API](https://apis.io/apis/unified-to/unified-to-healthcare-api/) — The healthcare API from Unified.to, for healthcare.
+- [Unified.to Legal API](https://apis.io/apis/unified-to/unified-to-legal-api/) — The legal API from Unified.to, for legal.
+- [Unified.to Performance API](https://apis.io/apis/unified-to/unified-to-performance-api/) — The performance API from Unified.to, for performance.
+- [Unified.to Plm API](https://apis.io/apis/unified-to/unified-to-plm-api/) — The plm API from Unified.to, for plm.
+- [Unified.to Printing API](https://apis.io/apis/unified-to/unified-to-printing-api/) — The printing API from Unified.to, for printing.
+- [Unified.to Property API](https://apis.io/apis/unified-to/unified-to-property-api/) — The property API from Unified.to, for property.
+- [Unified.to Qms API](https://apis.io/apis/unified-to/unified-to-qms-api/) — The qms API from Unified.to, for qms.
+- [Unified.to Social API](https://apis.io/apis/unified-to/unified-to-social-api/) — The social API from Unified.to, for social.
 
 ### Published properties
 
@@ -124,6 +140,12 @@ Multi-step workflows that chain operations into a business task.
 - [Unified.to HRIS Employee Onboarding](https://apis.io/arazzos/unified-to/unified-to-hris-employee-onboarding-workflow/)
 - [Unified.to HRIS Time-Off Request](https://apis.io/arazzos/unified-to/unified-to-hris-timeoff-request-workflow/)
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Unified To Webhooks](https://apis.io/asyncapis/unified-to/unified-to-webhooks/)
+
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -134,7 +156,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Unified To Agentic Access](https://apis.io/agentic-access/unified-to/unified-to-agentic-access/)
+- [Unified.to Agentic Access](https://apis.io/agentic-access/unified-to/unified-to-agentic-access/)
 
 #### JSON Schema (1096)
 
@@ -171,18 +193,18 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Unified To Accounting Invoice Structure](https://apis.io/json-structure/unified-to/unified-to-accounting-invoice-structure/)
-- [Unified To Ats Candidate Structure](https://apis.io/json-structure/unified-to/unified-to-ats-candidate-structure/)
-- [Unified To Calendar Event Structure](https://apis.io/json-structure/unified-to/unified-to-calendar-event-structure/)
-- [Unified To Commerce Item Structure](https://apis.io/json-structure/unified-to/unified-to-commerce-item-structure/)
-- [Unified To Crm Contact Structure](https://apis.io/json-structure/unified-to/unified-to-crm-contact-structure/)
-- [Unified To Crm Deal Structure](https://apis.io/json-structure/unified-to/unified-to-crm-deal-structure/)
-- [Unified To Hris Employee Structure](https://apis.io/json-structure/unified-to/unified-to-hris-employee-structure/)
-- [Unified To Messaging Message Structure](https://apis.io/json-structure/unified-to/unified-to-messaging-message-structure/)
-- [Unified To Payment Payment Structure](https://apis.io/json-structure/unified-to/unified-to-payment-payment-structure/)
-- [Unified To Structure](https://apis.io/json-structure/unified-to/unified-to-structure/)
-- [Unified To Task Task Structure](https://apis.io/json-structure/unified-to/unified-to-task-task-structure/)
-- [Unified To Ticketing Ticket Structure](https://apis.io/json-structure/unified-to/unified-to-ticketing-ticket-structure/)
+- [Unified.to Accounting Invoice Structure](https://apis.io/json-structure/unified-to/unified-to-accounting-invoice-structure/)
+- [Unified.to Ats Candidate Structure](https://apis.io/json-structure/unified-to/unified-to-ats-candidate-structure/)
+- [Unified.to Calendar Event Structure](https://apis.io/json-structure/unified-to/unified-to-calendar-event-structure/)
+- [Unified.to Commerce Item Structure](https://apis.io/json-structure/unified-to/unified-to-commerce-item-structure/)
+- [Unified.to Crm Contact Structure](https://apis.io/json-structure/unified-to/unified-to-crm-contact-structure/)
+- [Unified.to Crm Deal Structure](https://apis.io/json-structure/unified-to/unified-to-crm-deal-structure/)
+- [Unified.to Hris Employee Structure](https://apis.io/json-structure/unified-to/unified-to-hris-employee-structure/)
+- [Unified.to Messaging Message Structure](https://apis.io/json-structure/unified-to/unified-to-messaging-message-structure/)
+- [Unified.to Payment Payment Structure](https://apis.io/json-structure/unified-to/unified-to-payment-payment-structure/)
+- [Unified.to Structure](https://apis.io/json-structure/unified-to/unified-to-structure/)
+- [Unified.to Task Task Structure](https://apis.io/json-structure/unified-to/unified-to-task-task-structure/)
+- [Unified.to Ticketing Ticket Structure](https://apis.io/json-structure/unified-to/unified-to-ticketing-ticket-structure/)
 
 #### JSON-LD (1)
 
@@ -200,9 +222,9 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Unified To Create Hris Employee Example](https://apis.io/examples/unified-to/unified-to-create-hris-employee-example/)
-- [Unified To List Ats Jobs Example](https://apis.io/examples/unified-to/unified-to-list-ats-jobs-example/)
-- [Unified To List Crm Contacts Example](https://apis.io/examples/unified-to/unified-to-list-crm-contacts-example/)
+- [Unified.to Create Hris Employee Example](https://apis.io/examples/unified-to/unified-to-create-hris-employee-example/)
+- [Unified.to List Ats Jobs Example](https://apis.io/examples/unified-to/unified-to-list-ats-jobs-example/)
+- [Unified.to List Crm Contacts Example](https://apis.io/examples/unified-to/unified-to-list-crm-contacts-example/)
 
 #### Collections (275)
 
@@ -235,39 +257,72 @@ Postman and Open Collection request collections.
 - [Unified.to account category API](https://apis.io/collections/unified-to/open-unified-to-category-api/)
 - …and 250 more published on APIs.io
 
-#### Governance rules (2)
+#### Overlays (29)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Unified.to Accounting Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-accounting-api-phrasing-overlay/)
+- [Unified.to Ads Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-ads-api-phrasing-overlay/)
+- [Unified.to Assessment Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-assessment-api-phrasing-overlay/)
+- [Unified.to Ats Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-ats-api-phrasing-overlay/)
+- [Unified.to Auth Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-auth-api-phrasing-overlay/)
+- [Unified.to Calendar Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-calendar-api-phrasing-overlay/)
+- [Unified.to Commerce Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-commerce-api-phrasing-overlay/)
+- [Unified.to Crm Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-crm-api-phrasing-overlay/)
+- [Unified.to Enrich Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-enrich-api-phrasing-overlay/)
+- [Unified.to Forms Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-forms-api-phrasing-overlay/)
+- [Unified.to Genai Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-genai-api-phrasing-overlay/)
+- [Unified.to Hris Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-hris-api-phrasing-overlay/)
+- [Unified.to Kms Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-kms-api-phrasing-overlay/)
+- [Unified.to Lms Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-lms-api-phrasing-overlay/)
+- [Unified.to Martech Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-martech-api-phrasing-overlay/)
+- [Unified.to Messaging Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-messaging-api-phrasing-overlay/)
+- [Unified.to Metadata Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-metadata-api-phrasing-overlay/)
+- [Unified.to Passthrough Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-passthrough-api-phrasing-overlay/)
+- [Unified.to Payment Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-payment-api-phrasing-overlay/)
+- [Unified.to Repo Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-repo-api-phrasing-overlay/)
+- [Unified.to Scim Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-scim-api-phrasing-overlay/)
+- [Unified.to Shipping Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-shipping-api-phrasing-overlay/)
+- [Unified.to Signing Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-signing-api-phrasing-overlay/)
+- [Unified.to Storage Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-storage-api-phrasing-overlay/)
+- [Unified.to Task Api Phrasing Overlay](https://apis.io/overlays/unified-to/unified-to-task-api-phrasing-overlay/)
+- …and 4 more published on APIs.io
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Unified.to — jsonschema rules](https://apis.io/rules/unified-to/unified-to-jsonschema-spectral-rules/)
+- [Unified.to API Rules](https://apis.io/rules/unified-to/unified-to-rules/)
 - [Unified.to API Rules](https://apis.io/rules/unified-to/unified-to-spectral-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Unified To Authentication](https://apis.io/security/unified-to/unified-to-authentication/)
-- [Unified To Domain Security](https://apis.io/security/unified-to/unified-to-domain-security/)
-- [Unified To Trust Center](https://apis.io/security/unified-to/unified-to-trust-center/)
-- [Unified To Vulnerability Disclosure](https://apis.io/security/unified-to/unified-to-vulnerability-disclosure/)
+- [Unified.to Authentication](https://apis.io/security/unified-to/unified-to-authentication/)
+- [Unified.to Domain Security](https://apis.io/security/unified-to/unified-to-domain-security/)
+- [Unified.to Trust Center](https://apis.io/security/unified-to/unified-to-trust-center/)
+- [Unified.to Vulnerability Disclosure](https://apis.io/security/unified-to/unified-to-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Unified To Plans Pricing](https://apis.io/plans/unified-to/unified-to-plans-pricing/)
+- [Unified.to Plans Pricing](https://apis.io/plans/unified-to/unified-to-plans-pricing/)
+- [Unified.to Price Estimates](https://apis.io/plans/unified-to/unified-to-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Unified To Rate Limits](https://apis.io/rate-limits/unified-to/unified-to-rate-limits/)
+- [Unified.to Rate Limits](https://apis.io/rate-limits/unified-to/unified-to-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Unified To Finops](https://apis.io/finops/unified-to/unified-to-finops/)
+- [Unified.to Finops](https://apis.io/finops/unified-to/unified-to-finops/)
 
 ## Where to find this API
 
@@ -281,6 +336,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Changelog](https://unified.to/changelog)
 - [Blog](https://unified.to/blog)
 - [Security](https://unified.to/security)
+- [Compliance](https://unified.to/security)
 - [Trust centre](https://app.mycroft.io/trust/unified-to)
 - [Terms of service](https://unified.to/tos)
 - [Privacy policy](https://unified.to/privacy)
@@ -289,18 +345,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 63.9** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 72.2** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 60.0 |
-| Contract quality | 65.7 |
+| Contract quality | 76.8 |
 | Contract governance | 27.3 |
-| Operational transparency | 55.3 |
+| Operational transparency | 50.0 |
 | Developer ergonomics | 69.0 |
-| Access clarity | 60.5 |
+| Access clarity | 91.5 |
 
-**Agent readiness 26.1** — agent-aware
+**Agent readiness 27.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -320,11 +376,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
-| Protected Resource Metadata | — |
+| Protected Resource Metadata | documented (partial credit) |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 35.3** — Horizontal (data, software, accessibility, platform)
 
