@@ -158,7 +158,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Unified.to Agentic Access](https://apis.io/agentic-access/unified-to/unified-to-agentic-access/)
 
-#### JSON Schema (1096)
+#### JSON Schema (1192)
 
 The data models the API reads and writes.
 
@@ -187,7 +187,7 @@ The data models the API reads and writes.
 - [AccountingContacts](https://apis.io/schemas/unified-to/unified-to-accountingcontacts/)
 - [AccountingCreditmemo](https://apis.io/schemas/unified-to/unified-to-accountingcreditmemo/)
 - [AccountingCreditmemoes](https://apis.io/schemas/unified-to/unified-to-accountingcreditmemoes/)
-- …and 1071 more published on APIs.io
+- …and 1167 more published on APIs.io
 
 #### JSON Structure (12)
 
